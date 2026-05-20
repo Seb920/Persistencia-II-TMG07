@@ -1,6 +1,6 @@
 [submodule "Actividad1"]
 	path = Actividad1
-	url = https://github.com/Seb920/basededatos.git
-[submodule "Actividad2_Y_ejercicio_completos"]
-	path = Actividad2_Y_ejercicio_completos
 	url = https://github.com/Seb920/archivointerno.git
+[submodule "Actividad2_y_EJERCICIO_completos"]
+	path = Actividad2_y_EJERCICIO_completos
+	url = https://github.com/Seb920/basededatos.git
